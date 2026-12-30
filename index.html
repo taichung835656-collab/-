@@ -794,20 +794,6 @@
       <span class="legend-item"><span class="dot torso"></span>自身 安全穿過</span>
     </section>
 
-    <section class="board-wrap" id="boardWrap">
-      <canvas id="gameCanvas" aria-label="貪食蛇遊戲畫布"></canvas>
-
-      <div id="overlay" class="overlay">
-        <span id="overlayBadge" class="overlay-badge danger">單機 BOSS 討伐戰</span>
-        <h2 id="overlayTitle">第 1 關｜黑寡婦毒蜘蛛</h2>
-        <p id="overlayDesc">HP 500・每 20 秒回血 10%・大招 5 秒後插入 15 秒追蹤普攻（共 5 招）・每 30 秒變換移動方式。毒彈碰頭死亡歸零，碰身 -20 分；擊敗 BOSS 且分數大於 250 分即過關！</p>
-        <div class="overlay-actions">
-          <button id="startBtn" class="primary-btn" type="button">開始討伐</button>
-          <button id="overlayRestartBtn" class="secondary-btn hidden" type="button">重新開始</button>
-        </div>
-      </div>
-    </section>
-
     <section class="skill-bar" aria-label="蛇的技能">
       <button id="skill1Btn" class="skill-btn" type="button" data-skill="0" title="花費 20 分，加速 10 秒，結束後冷卻 5 秒">
         <span class="skill-info"><span class="skill-key">1</span><span>疾速衝刺</span></span>
@@ -821,6 +807,20 @@
         <span class="skill-info"><span class="skill-key">3</span><span>雙倍重擊</span></span>
         <span id="skill3Status" class="skill-status">-60 分</span>
       </button>
+    </section>
+
+    <section class="board-wrap" id="boardWrap">
+      <canvas id="gameCanvas" aria-label="貪食蛇遊戲畫布"></canvas>
+
+      <div id="overlay" class="overlay">
+        <span id="overlayBadge" class="overlay-badge danger">單機 BOSS 討伐戰</span>
+        <h2 id="overlayTitle">第 1 關｜黑寡婦毒蜘蛛</h2>
+        <p id="overlayDesc">HP 500・每 20 秒回血 10%・大招 5 秒後插入 15 秒追蹤普攻（共 5 招）・每 30 秒變換移動方式。毒彈碰頭死亡歸零，碰身 -20 分；擊敗 BOSS 且分數大於 250 分即過關！</p>
+        <div class="overlay-actions">
+          <button id="startBtn" class="primary-btn" type="button">開始討伐</button>
+          <button id="overlayRestartBtn" class="secondary-btn hidden" type="button">重新開始</button>
+        </div>
+      </div>
     </section>
 
     <div class="control-hint">
